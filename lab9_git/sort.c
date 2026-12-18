@@ -11,3 +11,4 @@ void bubble_sort(int a[], int n) {
     }
 }
 // Bubble sort implementation
+// Sorting elements in ascending order
